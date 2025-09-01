@@ -1,0 +1,26 @@
+body{
+    color: white;
+    background: black;
+    margin:0px ;
+}
+
+header { 
+    border-bottom: solid 1px hwb(124 64% 1% / 0.931);
+    padding: 20px;
+    font-size: 30px; 
+    color: hwb(124 64% 1% / 0.931);
+}
+
+
+section{ 
+	background: #7c62e7;
+    padding-bottom: 80px;
+    padding-top: 80px;
+    display: flex ;
+    justify-content: center;
+}
+
+.chamade-texto { 
+margin-right: 5%; 
+
+} 
